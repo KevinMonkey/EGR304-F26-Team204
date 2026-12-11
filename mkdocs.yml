@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 site_name: EGR 304 Team 204 Fall 2026 Report
 site_url: 
 repo_url: ASU-EGR304-2026-F-204
+=======
+site_name: EGR 304 Team 204 Fall 2026 Team Report
+site_url: 
+repo_url: https://github.com/ASU-EGR304-2026-F-204/ASU-EGR304-2026-F-204
+>>>>>>> e47909ec4479ac7ea7fdfc8fe7c9fd4ff8cc2cc7
 edit_uri: edit/main/docs/
 theme:
   name: material
